@@ -1,0 +1,115 @@
+@import "tailwindcss";
+
+:root {
+  --background: #e9e5dc;
+  --foreground: #1d241f;
+  --device-shell: #faf9f4;
+  --device-edge: #d8d7d0;
+  --screen-bg: #ced6cc;
+  --screen-deep: #b8c2b7;
+  --screen-ink: #203028;
+  --screen-muted: #50675c;
+  --wheel-ring: #eff0eb;
+  --wheel-center: #f9faf7;
+  --highlight: #33493f;
+  --glow: rgba(255, 255, 255, 0.65);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-body);
+  --font-mono: var(--font-screen);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--background);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-body), sans-serif;
+  background-image:
+    radial-gradient(circle at top, rgba(255, 255, 255, 0.72), transparent 35%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.22), transparent 42%);
+}
+
+button,
+input {
+  font: inherit;
+}
+
+::selection {
+  background: rgba(77, 102, 90, 0.24);
+  color: var(--foreground);
+}
+
+.lcd-grid::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background:
+    linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.16) 0%,
+      rgba(255, 255, 255, 0) 18%,
+      rgba(37, 52, 44, 0.06) 100%
+    ),
+    repeating-linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.04) 0,
+      rgba(255, 255, 255, 0.04) 1px,
+      rgba(40, 58, 48, 0.02) 1px,
+      rgba(40, 58, 48, 0.02) 3px
+    );
+  opacity: 0.7;
+  pointer-events: none;
+}
+
+.lcd-grid::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background-image: radial-gradient(
+    rgba(25, 39, 31, 0.09) 0.7px,
+    transparent 0.7px
+  );
+  background-size: 6px 6px;
+  mix-blend-mode: multiply;
+  opacity: 0.18;
+  pointer-events: none;
+}
+
+.device-highlight::before {
+  content: "";
+  position: absolute;
+  inset: 1px 1px auto 1px;
+  height: 42%;
+  border-radius: 2.4rem;
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.95),
+    rgba(255, 255, 255, 0.06)
+  );
+  pointer-events: none;
+}
+
+.screen-copy {
+  font-family: var(--font-screen), monospace;
+  letter-spacing: -0.01em;
+}
+
+.thin-scrollbar {
+  scrollbar-width: none;
+}
+
+.thin-scrollbar::-webkit-scrollbar {
+  display: none;
+}
