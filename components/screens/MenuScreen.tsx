@@ -13,15 +13,12 @@ export function MenuScreen() {
     <div className="flex h-full flex-col">
       <MenuList items={MAIN_MENU_ITEMS} selectedIndex={mainMenuIndex} />
 
-      <div className="mt-auto rounded-[0.95rem] border border-black/8 bg-white/16 px-3 py-2.5">
-        <p className="screen-copy text-[0.62rem] uppercase tracking-[0.18em] text-[color:var(--screen-muted)]">
-          {current?.label}
-        </p>
-        <p className="mt-1 text-[0.8rem] leading-5 text-[color:var(--screen-ink)]/82">
+      <div className="mt-auto px-1 pb-0.5">
+        <p className="line-clamp-1 text-[0.72rem] leading-4 text-[color:var(--screen-ink)]/82">
           {current?.description}
         </p>
-        <p className="mt-2 text-[0.72rem] text-[color:var(--screen-muted)]">
-          Scroll to navigate. Press center to select.
+        <p className="mt-1 text-[0.66rem] text-[color:var(--screen-muted)]">
+          滚动切换，按中键确认。
         </p>
       </div>
     </div>

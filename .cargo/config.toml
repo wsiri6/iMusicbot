@@ -1,0 +1,5 @@
+[registries.crates-io]
+protocol = "sparse"
+
+[build]
+target-dir = "src-tauri/target"

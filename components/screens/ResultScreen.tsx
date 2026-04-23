@@ -6,9 +6,9 @@ import { usePodStore } from "@/store/usePodStore";
 import { ResultCard } from "../shared/ResultCard";
 
 const SOURCE_COPY = {
-  talk: "Agent reply",
-  mix: "Generated mix",
-  quickPicks: "Quick pick result",
+  talk: "助理回应",
+  mix: "生成结果",
+  quickPicks: "快速推荐",
 };
 
 export function ResultScreen() {
@@ -26,7 +26,7 @@ export function ResultScreen() {
     <div className="flex h-full flex-col">
       <div className="mb-3">
         <p className="screen-copy text-[0.62rem] uppercase tracking-[0.18em] text-[color:var(--screen-muted)]">
-          {resultSource ? SOURCE_COPY[resultSource] : "Result"}
+          {resultSource ? SOURCE_COPY[resultSource] : "结果"}
         </p>
         <p className="mt-1 line-clamp-2 text-[0.8rem] leading-5 text-[color:var(--screen-ink)]/82">
           {activePrompt}
@@ -56,7 +56,7 @@ export function ResultScreen() {
         </div>
 
         <p className="mt-3 text-[0.72rem] leading-5 text-[color:var(--screen-muted)]">
-          Center views tracks. Left or right switches candidates. Bottom saves.
+          按中键查看曲目，左右切换方案，底部按键可保存。
         </p>
       </div>
     </div>

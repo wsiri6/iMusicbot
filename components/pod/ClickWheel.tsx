@@ -2,7 +2,7 @@
 
 import type { PointerEvent as ReactPointerEvent } from "react";
 import { useEffect, useRef } from "react";
-import { Bookmark, SkipBack, SkipForward } from "lucide-react";
+import { Pause, Play, SkipBack, SkipForward } from "lucide-react";
 import { motion } from "framer-motion";
 
 import { LONG_PRESS_MS } from "@/lib/constants";
@@ -226,10 +226,10 @@ export function ClickWheel() {
   };
 
   return (
-    <div className="relative mx-auto aspect-square w-[92%] max-w-[290px]">
+    <div className="relative mx-auto aspect-square w-[92%] max-w-[292px]">
       <motion.div
-        whileTap={{ scale: 0.995 }}
-        className="relative h-full w-full rounded-full border border-black/6 bg-[linear-gradient(180deg,_rgba(252,252,248,0.98),_rgba(235,236,231,0.96))] shadow-[inset_0_1px_0_rgba(255,255,255,0.95),0_22px_38px_rgba(105,104,94,0.14)]"
+        whileTap={{ scale: 0.997 }}
+        className="relative h-full w-full rounded-full border border-[#c8c8c8] bg-[radial-gradient(circle_at_35%_30%,_#ffffff,_#eeeeee_52%,_#dadada_100%)] shadow-[inset_0_14px_18px_rgba(255,255,255,0.72),inset_0_-10px_18px_rgba(0,0,0,0.06),0_18px_34px_rgba(83,83,83,0.16)]"
         onPointerDown={handleRingPointerDown}
         onPointerMove={handleRingPointerMove}
         onPointerUp={handleRingPointerUp}
@@ -239,36 +239,41 @@ export function ClickWheel() {
           navigateWheel(event.deltaY > 0 ? 1 : -1);
         }}
       >
-        <div className="pointer-events-none absolute inset-[8%] rounded-full border border-white/80 shadow-[inset_0_8px_12px_rgba(255,255,255,0.5)]" />
+        <div className="pointer-events-none absolute inset-[7.5%] rounded-full border border-white/75 shadow-[inset_0_10px_18px_rgba(255,255,255,0.58)]" />
 
         <WheelButton
-          title="Back"
-          label="Menu"
-          className="left-1/2 top-[5%] h-[22%] w-[38%] -translate-x-1/2"
+          title="返回"
+          label="菜单"
+          className="left-1/2 top-[7%] h-[18%] w-[32%] -translate-x-1/2"
           onPointerDown={handleMenuPressStart}
           onPointerUp={handleMenuPressEnd}
           onPointerLeave={handleMenuPressEnd}
         />
 
         <WheelButton
-          title="Previous result"
+          title="上一个方案"
           icon={SkipBack}
-          className="left-[4%] top-1/2 h-[28%] w-[24%] -translate-y-1/2"
+          className="left-[7%] top-1/2 h-[22%] w-[20%] -translate-y-1/2"
           onClick={() => shiftResult(-1)}
         />
 
         <WheelButton
-          title="Next result"
+          title="下一个方案"
           icon={SkipForward}
-          className="right-[4%] top-1/2 h-[28%] w-[24%] -translate-y-1/2"
+          className="right-[7%] top-1/2 h-[22%] w-[20%] -translate-y-1/2"
           onClick={() => shiftResult(1)}
         />
 
         <WheelButton
-          title="Save result"
-          icon={Bookmark}
-          className="bottom-[4%] left-1/2 h-[24%] w-[26%] -translate-x-1/2"
+          title="保存或预览"
+          className="bottom-[7%] left-1/2 h-[18%] w-[24%] -translate-x-1/2"
           onClick={triggerBottomAction}
+          content={
+            <div className="flex items-center gap-1 text-[#9a9a9a]">
+              <Play className="h-4 w-4 fill-current" />
+              <Pause className="h-4 w-4" />
+            </div>
+          }
         />
 
         <CenterButton

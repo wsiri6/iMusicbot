@@ -19,10 +19,10 @@ export function TalkScreen() {
           className="mb-4 h-14 w-14 rounded-full border border-[color:var(--highlight)]/28 bg-[color:var(--highlight)]/10"
         />
         <h2 className="text-lg font-semibold text-[color:var(--screen-ink)]">
-          Building your mix...
+          正在整理歌单…
         </h2>
         <p className="mt-2 max-w-[14rem] text-sm leading-5 text-[color:var(--screen-ink)]/78">
-          {activePrompt || "The agent is shaping a response."}
+          {activePrompt || "音乐助理正在整理这一条回应。"}
         </p>
       </div>
     );
@@ -47,10 +47,10 @@ export function TalkScreen() {
           ))}
         </div>
         <h2 className="mt-4 text-lg font-semibold text-[color:var(--screen-ink)]">
-          Listening...
+          正在聆听…
         </h2>
         <p className="mt-2 max-w-[14rem] text-sm leading-5 text-[color:var(--screen-ink)]/78">
-          Hold center to speak. Release when you want the agent to begin.
+          按住中键说话，松开后开始生成结果。
         </p>
       </div>
     );
@@ -60,14 +60,13 @@ export function TalkScreen() {
     <div className="flex h-full flex-col">
       <div className="rounded-[1rem] border border-black/8 bg-white/18 px-3 py-3">
         <p className="screen-copy text-[0.62rem] uppercase tracking-[0.18em] text-[color:var(--screen-muted)]">
-          Talk
+          对话
         </p>
         <h2 className="mt-2 text-lg font-semibold text-[color:var(--screen-ink)]">
-          A music agent with a calm voice.
+          一个会听情绪的音乐助理。
         </h2>
         <p className="mt-2 text-[0.8rem] leading-5 text-[color:var(--screen-ink)]/82">
-          Press center to type. Hold center to speak. Suggestions stay short so
-          the screen can breathe.
+          按一下中键输入，长按中键说话。建议保持一句话，小屏会替你把它变成歌单。
         </p>
       </div>
 
@@ -85,7 +84,7 @@ export function TalkScreen() {
       </div>
 
       <p className="mt-auto text-[0.72rem] text-[color:var(--screen-muted)]">
-        A playlist for this version of you.
+        给此刻的你，一份刚刚好的歌单。
       </p>
     </div>
   );

@@ -11,6 +11,18 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000).
 
+## Run as a desktop app
+
+```bash
+npm run desktop:dev
+```
+
+Build the desktop app with:
+
+```bash
+npm run desktop:build
+```
+
 ## Scripts
 
 ```bash
@@ -18,6 +30,8 @@ npm run dev
 npm run build
 npm run start
 npm run lint
+npm run desktop:dev
+npm run desktop:build
 ```
 
 ## Included MVP flows

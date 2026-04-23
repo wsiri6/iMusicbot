@@ -2,6 +2,9 @@ import type { Metadata } from "next";
 import { IBM_Plex_Mono, IBM_Plex_Sans } from "next/font/google";
 import "./globals.css";
 
+const isDesktopShell = process.env.NEXT_PUBLIC_DESKTOP_SHELL === "tauri";
+const shellClassName = isDesktopShell ? "desktop-shell" : "";
+
 const plexSans = IBM_Plex_Sans({
   variable: "--font-body",
   subsets: ["latin"],
@@ -15,8 +18,8 @@ const plexMono = IBM_Plex_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "PodAgent",
-  description: "An iPod-inspired AI music agent MVP.",
+  title: "音乐助理",
+  description: "一个住在 iPod 风格设备里的桌面音乐助理。",
 };
 
 export default function RootLayout({
@@ -26,10 +29,12 @@ export default function RootLayout({
 }>) {
   return (
     <html
-      lang="en"
-      className={`${plexSans.variable} ${plexMono.variable} h-full antialiased`}
+      lang="zh-CN"
+      className={`${plexSans.variable} ${plexMono.variable} ${shellClassName} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className={`${shellClassName} min-h-full flex flex-col`}>
+        {children}
+      </body>
     </html>
   );
 }

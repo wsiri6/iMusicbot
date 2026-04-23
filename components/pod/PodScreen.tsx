@@ -10,10 +10,10 @@ type PodScreenProps = {
 
 export function PodScreen({ title, status, children }: PodScreenProps) {
   return (
-    <div className="lcd-grid relative overflow-hidden rounded-[1.7rem] border border-black/8 bg-[linear-gradient(180deg,_rgba(217,224,215,0.9),_rgba(194,204,193,0.92))] p-3 shadow-[inset_0_1px_0_rgba(255,255,255,0.5),inset_0_-12px_24px_rgba(112,128,114,0.16)]">
-      <div className="relative h-[16.5rem] rounded-[1.25rem] border border-black/8 bg-[linear-gradient(180deg,_rgba(226,233,224,0.88),_rgba(198,209,197,0.88))] px-3 py-2 text-[color:var(--screen-ink)] shadow-[inset_0_1px_0_rgba(255,255,255,0.32)] sm:h-[17.5rem]">
+    <div className="relative overflow-hidden rounded-[0.95rem] border-[3px] border-[#121212] bg-[#f8f8f6] p-0.5 shadow-[0_2px_0_rgba(255,255,255,0.8),0_8px_18px_rgba(47,47,47,0.16)]">
+      <div className="relative h-[16rem] rounded-[0.68rem] bg-[linear-gradient(180deg,_#fefefe,_#f4f4f1_100%)] text-[#121212] sm:h-[17rem]">
         <StatusBar title={title} status={status} />
-        <div className="relative mt-3 h-[calc(100%-3rem)] overflow-hidden rounded-[1rem] border border-black/6 bg-white/10 px-3 py-2.5">
+        <div className="relative h-[calc(100%-2rem)] overflow-hidden rounded-b-[0.58rem] bg-[linear-gradient(180deg,_rgba(255,255,255,0.96),_rgba(246,246,243,0.94))] px-3 py-3">
           {children}
         </div>
       </div>

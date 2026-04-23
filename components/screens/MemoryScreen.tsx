@@ -11,22 +11,22 @@ export function MemoryScreen() {
   return (
     <div className="flex h-full flex-col gap-3">
       <SectionBlock
-        title="Recent Chats"
+        title="最近对话"
         active={submenuIndex === 0}
         lines={MEMORY_DATA.recentChats}
       />
       <SectionBlock
-        title="Recent Mixes"
+        title="最近歌单"
         active={submenuIndex === 1}
         lines={MEMORY_DATA.recentMixes}
       />
       <SectionBlock
-        title="Music Profile"
+        title="音乐画像"
         active={submenuIndex === 2}
         lines={[
-          `Top moods: ${MEMORY_DATA.musicProfile.topMoods.join(" / ")}`,
-          `Favorite styles: ${MEMORY_DATA.musicProfile.favoriteStyles.join(" / ")}`,
-          `Current phase: ${MEMORY_DATA.musicProfile.currentPhase}`,
+          `高频情绪：${MEMORY_DATA.musicProfile.topMoods.join(" / ")}`,
+          `偏好风格：${MEMORY_DATA.musicProfile.favoriteStyles.join(" / ")}`,
+          `最近阶段：${MEMORY_DATA.musicProfile.currentPhase}`,
         ]}
       />
     </div>

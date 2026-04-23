@@ -18,7 +18,7 @@ export function ResultCard({
       <div className="flex items-start justify-between gap-3">
         <div className="min-w-0">
           <p className="screen-copy text-[0.62rem] uppercase tracking-[0.18em] text-[color:var(--screen-muted)]">
-            Playlist
+            歌单
           </p>
           <h3 className="mt-1 text-[1.05rem] font-semibold leading-5 text-[color:var(--screen-ink)]">
             {result.title}
@@ -45,8 +45,8 @@ export function ResultCard({
       </p>
 
       <div className="screen-copy mt-3 flex items-center justify-between text-[0.62rem] uppercase tracking-[0.16em] text-[color:var(--screen-muted)]">
-        <span>{result.trackCount} tracks</span>
-        <span>A playlist for this version of you</span>
+        <span>{result.trackCount} 首</span>
+        <span>给此刻的你</span>
       </div>
 
       {showTracks ? (
@@ -57,7 +57,7 @@ export function ResultCard({
                 {index + 1}. {track}
               </span>
               <span className="screen-copy text-[0.62rem] uppercase tracking-[0.16em] text-[color:var(--screen-muted)]">
-                Track
+                曲目
               </span>
             </li>
           ))}

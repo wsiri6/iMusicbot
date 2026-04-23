@@ -1,12 +1,13 @@
 "use client";
 
-import type { ComponentType } from "react";
+import type { ComponentType, ReactNode } from "react";
 
 import { motion } from "framer-motion";
 
 type WheelButtonProps = {
   label?: string;
   icon?: ComponentType<{ className?: string }>;
+  content?: ReactNode;
   className: string;
   title: string;
   onPointerDown?: () => void;
@@ -18,6 +19,7 @@ type WheelButtonProps = {
 export function WheelButton({
   label,
   icon: Icon,
+  content,
   className,
   title,
   onPointerDown,
@@ -30,16 +32,17 @@ export function WheelButton({
       type="button"
       aria-label={title}
       data-wheel-button="true"
-      whileTap={{ scale: 0.96 }}
-      className={`absolute flex select-none items-center justify-center rounded-full text-[color:var(--highlight)] transition-colors hover:bg-white/45 ${className}`}
+      whileTap={{ scale: 0.97 }}
+      className={`absolute flex select-none items-center justify-center rounded-full text-[#959595] transition-colors hover:bg-white/34 ${className}`}
       onPointerDown={onPointerDown}
       onPointerUp={onPointerUp}
       onPointerLeave={onPointerLeave}
       onClick={onClick}
     >
-      {Icon ? <Icon className="h-5 w-5" /> : null}
-      {label ? (
-        <span className="text-[0.7rem] font-semibold uppercase tracking-[0.18em]">
+      {content ? content : null}
+      {!content && Icon ? <Icon className="h-5 w-5" /> : null}
+      {!content && label ? (
+        <span className="text-[0.82rem] font-semibold uppercase tracking-[0.08em] text-[#9b9b9b]">
           {label}
         </span>
       ) : null}

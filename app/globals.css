@@ -1,17 +1,17 @@
 @import "tailwindcss";
 
 :root {
-  --background: #e9e5dc;
-  --foreground: #1d241f;
-  --device-shell: #faf9f4;
-  --device-edge: #d8d7d0;
-  --screen-bg: #ced6cc;
-  --screen-deep: #b8c2b7;
-  --screen-ink: #203028;
-  --screen-muted: #50675c;
-  --wheel-ring: #eff0eb;
-  --wheel-center: #f9faf7;
-  --highlight: #33493f;
+  --background: #dcdcdc;
+  --foreground: #161616;
+  --device-shell: #ebebeb;
+  --device-edge: #8f8f8f;
+  --screen-bg: #f6f6f4;
+  --screen-deep: #e1e1de;
+  --screen-ink: #171717;
+  --screen-muted: #6f6f6f;
+  --wheel-ring: #ececec;
+  --wheel-center: #dddddd;
+  --highlight: #343434;
   --glow: rgba(255, 255, 255, 0.65);
 }
 
@@ -33,10 +33,34 @@ html {
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: var(--font-body), sans-serif;
+  font-family:
+    var(--font-body),
+    "PingFang SC",
+    "Hiragino Sans GB",
+    "Microsoft YaHei",
+    sans-serif;
   background-image:
-    radial-gradient(circle at top, rgba(255, 255, 255, 0.72), transparent 35%),
-    linear-gradient(180deg, rgba(255, 255, 255, 0.22), transparent 42%);
+    radial-gradient(circle at top, rgba(255, 255, 255, 0.72), transparent 32%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.18), transparent 36%),
+    linear-gradient(180deg, #e0e0e0, #cccccc);
+}
+
+html.desktop-shell,
+body.desktop-shell {
+  background: transparent;
+}
+
+body.desktop-shell {
+  background-image: none;
+  overflow: hidden;
+}
+
+.desktop-shell [data-tauri-drag-region] {
+  app-region: drag;
+}
+
+.desktop-shell [data-no-drag="true"] {
+  app-region: no-drag;
 }
 
 button,
@@ -45,7 +69,7 @@ input {
 }
 
 ::selection {
-  background: rgba(77, 102, 90, 0.24);
+  background: rgba(90, 90, 90, 0.18);
   color: var(--foreground);
 }
 
@@ -57,18 +81,18 @@ input {
   background:
     linear-gradient(
       180deg,
-      rgba(255, 255, 255, 0.16) 0%,
+      rgba(255, 255, 255, 0.24) 0%,
       rgba(255, 255, 255, 0) 18%,
-      rgba(37, 52, 44, 0.06) 100%
+      rgba(0, 0, 0, 0.04) 100%
     ),
     repeating-linear-gradient(
       180deg,
-      rgba(255, 255, 255, 0.04) 0,
-      rgba(255, 255, 255, 0.04) 1px,
-      rgba(40, 58, 48, 0.02) 1px,
-      rgba(40, 58, 48, 0.02) 3px
+      rgba(255, 255, 255, 0.02) 0,
+      rgba(255, 255, 255, 0.02) 1px,
+      rgba(0, 0, 0, 0.015) 1px,
+      rgba(0, 0, 0, 0.015) 3px
     );
-  opacity: 0.7;
+  opacity: 0.42;
   pointer-events: none;
 }
 
@@ -78,12 +102,12 @@ input {
   inset: 0;
   border-radius: inherit;
   background-image: radial-gradient(
-    rgba(25, 39, 31, 0.09) 0.7px,
+    rgba(0, 0, 0, 0.05) 0.7px,
     transparent 0.7px
   );
   background-size: 6px 6px;
   mix-blend-mode: multiply;
-  opacity: 0.18;
+  opacity: 0.08;
   pointer-events: none;
 }
 
@@ -95,14 +119,19 @@ input {
   border-radius: 2.4rem;
   background: linear-gradient(
     180deg,
-    rgba(255, 255, 255, 0.95),
-    rgba(255, 255, 255, 0.06)
+    rgba(255, 255, 255, 0.88),
+    rgba(255, 255, 255, 0.02)
   );
   pointer-events: none;
 }
 
 .screen-copy {
-  font-family: var(--font-screen), monospace;
+  font-family:
+    var(--font-screen),
+    "PingFang SC",
+    "Hiragino Sans GB",
+    "Microsoft YaHei",
+    monospace;
   letter-spacing: -0.01em;
 }
 

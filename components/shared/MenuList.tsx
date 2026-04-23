@@ -13,7 +13,7 @@ export function MenuList({ items, selectedIndex }: MenuListProps) {
   const windowed = getVisibleWindow(items, selectedIndex, SCREEN_ROW_LIMIT);
 
   return (
-    <ul className="space-y-1">
+    <ul className="space-y-0.5">
       {windowed.items.map((item, offset) => {
         const absoluteIndex = windowed.start + offset;
         const selected = absoluteIndex === selectedIndex;
@@ -21,7 +21,7 @@ export function MenuList({ items, selectedIndex }: MenuListProps) {
         return (
           <li
             key={`${item.label}-${absoluteIndex}`}
-            className={`screen-copy flex min-h-[2.15rem] items-center justify-between rounded-[0.8rem] px-2.5 py-2 text-sm transition-colors ${
+            className={`screen-copy flex min-h-[1.95rem] items-center justify-between rounded-[0.8rem] px-2.5 py-1.5 text-[0.94rem] transition-colors ${
               selected
                 ? "bg-[color:var(--highlight)] text-white shadow-[inset_0_1px_0_rgba(255,255,255,0.16)]"
                 : "text-[color:var(--screen-ink)]/92"

@@ -42,13 +42,13 @@ export function TextInputOverlay() {
             onMouseDown={(event) => event.stopPropagation()}
           >
             <p className="screen-copy text-[0.68rem] uppercase tracking-[0.2em] text-[#586d62]">
-              {textInputContext === "mix" ? "Custom Mix Prompt" : "Talk to PodAgent"}
+              {textInputContext === "mix" ? "自定义歌单" : "和音乐助理说说"}
             </p>
             <h2 className="mt-2 text-xl font-semibold text-[#24342c]">
-              Describe your mood in one line.
+              用一句话描述你现在想听什么。
             </h2>
             <p className="mt-2 text-sm leading-6 text-[#4a5d54]">
-              Keep it short. The small screen will handle the rest.
+              简短一点就好，剩下的交给这块小屏幕。
             </p>
 
             <div className="mt-4 rounded-[1.1rem] border border-black/6 bg-white/75 px-4 py-3 shadow-[inset_0_1px_0_rgba(255,255,255,0.6)]">
@@ -78,14 +78,14 @@ export function TextInputOverlay() {
                 onClick={() => closeTextInput()}
                 className="rounded-full border border-black/8 px-4 py-2 text-[#51655b] transition-colors hover:bg-black/4"
               >
-                Cancel
+                取消
               </button>
               <button
                 type="button"
                 onClick={handleSubmit}
                 className="rounded-full bg-[#30463c] px-4 py-2 font-medium text-white transition-transform hover:scale-[1.02]"
               >
-                Send to Agent
+                发送
               </button>
             </div>
           </motion.div>

@@ -17,7 +17,7 @@ export function DetailScreen() {
     <div className="flex h-full flex-col">
       <ResultCard result={result} showTracks />
       <p className="mt-auto pt-3 text-[0.72rem] leading-5 text-[color:var(--screen-muted)]">
-        Menu goes back. Bottom can save this mix.
+        按 Menu 返回，底部按键可保存这份歌单。
       </p>
     </div>
   );

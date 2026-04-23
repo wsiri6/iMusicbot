@@ -197,7 +197,7 @@ export const usePodStore = create<PodStore>((set, get) => {
     prompt?: string;
   }) => {
     const state = get();
-    const promptLabel = input.prompt ?? input.optionLabel ?? "Building your mix";
+    const promptLabel = input.prompt ?? input.optionLabel ?? "正在生成歌单";
     const token = startThinking({
       prompt: promptLabel,
       source: "mix",
@@ -375,13 +375,13 @@ export const usePodStore = create<PodStore>((set, get) => {
       }
 
       if (state.appMode === "memory") {
-        showToast(setPartial, "Memory is browse-only in this MVP.");
+        showToast(setPartial, "记忆页在这个 MVP 里仅供浏览。");
         return;
       }
 
       if (state.appMode === "settings") {
         const setting = SETTINGS_ITEMS[state.submenuIndex];
-        showToast(setPartial, `${setting?.label ?? "Setting"} is preview-only.`);
+        showToast(setPartial, `${setting?.label ?? "设置"} 目前是预览项。`);
       }
     },
     goBack: () => {
@@ -527,7 +527,7 @@ export const usePodStore = create<PodStore>((set, get) => {
         (state.screenState === "result" || state.screenState === "detail") &&
         current
       ) {
-        showToast(setPartial, `Saved ${current.title}`);
+        showToast(setPartial, `已保存《${current.title}》`);
       }
     },
     runSuggestedTalk: async (prompt) => {

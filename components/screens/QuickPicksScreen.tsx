@@ -21,7 +21,7 @@ export function QuickPicksScreen() {
           className="mb-4 h-14 w-14 rounded-[1.2rem] border border-[color:var(--highlight)]/22 bg-[color:var(--highlight)]/10"
         />
         <h2 className="text-lg font-semibold text-[color:var(--screen-ink)]">
-          Quick pick in motion...
+          正在调出推荐…
         </h2>
         <p className="mt-2 max-w-[14rem] text-sm leading-5 text-[color:var(--screen-ink)]/78">
           {activePrompt}
@@ -38,7 +38,7 @@ export function QuickPicksScreen() {
 
       <div className="mt-auto rounded-[0.95rem] border border-black/8 bg-white/16 px-3 py-2.5">
         <p className="screen-copy text-[0.62rem] uppercase tracking-[0.18em] text-[color:var(--screen-muted)]">
-          Shortcut
+          快捷入口
         </p>
         <p className="mt-1 text-[0.8rem] leading-5 text-[color:var(--screen-ink)]/82">
           {current?.description}

@@ -23,7 +23,7 @@ export function MixScreen() {
           className="mb-4 h-16 w-16 rounded-full border border-[color:var(--highlight)]/28 bg-[color:var(--highlight)]/12"
         />
         <h2 className="text-lg font-semibold text-[color:var(--screen-ink)]">
-          Building your mix...
+          正在生成歌单…
         </h2>
         <p className="mt-2 max-w-[14rem] text-sm leading-5 text-[color:var(--screen-ink)]/78">
           {activePrompt}
@@ -41,7 +41,7 @@ export function MixScreen() {
 
         <div className="mt-auto rounded-[0.95rem] border border-black/8 bg-white/16 px-3 py-2.5">
           <p className="screen-copy text-[0.62rem] uppercase tracking-[0.18em] text-[color:var(--screen-muted)]">
-            Mix Path
+            歌单路径
           </p>
           <p className="mt-1 text-[0.8rem] leading-5 text-[color:var(--screen-ink)]/82">
             {current?.description}
@@ -63,14 +63,14 @@ export function MixScreen() {
           {category?.label}
         </p>
         <p className="mt-1 text-[0.8rem] leading-5 text-[color:var(--screen-ink)]/82">
-          Choose one route to move into generation.
+          选择一种路径，然后进入生成。
         </p>
       </div>
 
       <MenuList items={items} selectedIndex={submenuIndex} />
 
       <p className="mt-auto text-[0.72rem] text-[color:var(--screen-muted)]">
-        Menu returns to the previous layer.
+        按 Menu 返回上一层。
       </p>
     </div>
   );

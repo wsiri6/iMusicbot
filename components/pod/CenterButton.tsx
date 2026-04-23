@@ -16,15 +16,11 @@ export function CenterButton({
       type="button"
       aria-label="Center button"
       data-wheel-button="true"
-      whileTap={{ scale: 0.97 }}
-      className="absolute left-1/2 top-1/2 flex h-[46%] w-[46%] -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border border-black/6 bg-[linear-gradient(180deg,_rgba(255,255,255,0.95),_rgba(243,244,239,0.92))] shadow-[inset_0_1px_0_rgba(255,255,255,0.92),0_10px_20px_rgba(92,91,83,0.12)]"
+      whileTap={{ scale: 0.985 }}
+      className="absolute left-1/2 top-1/2 h-[44%] w-[44%] -translate-x-1/2 -translate-y-1/2 rounded-full border border-[#c9c9c9] bg-[radial-gradient(circle_at_35%_28%,_#f2f2f2,_#d7d7d7_55%,_#c3c3c3_100%)] shadow-[inset_0_14px_20px_rgba(255,255,255,0.45),inset_0_-8px_14px_rgba(0,0,0,0.08)]"
       onPointerDown={onPressStart}
       onPointerUp={onPressEnd}
       onPointerLeave={onPressEnd}
-    >
-      <div className="rounded-full border border-black/6 px-4 py-1.5 text-[0.65rem] font-semibold uppercase tracking-[0.2em] text-[color:var(--highlight)]">
-        Select
-      </div>
-    </motion.button>
+    />
   );
 }

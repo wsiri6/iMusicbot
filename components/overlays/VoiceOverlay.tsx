@@ -37,10 +37,10 @@ export function VoiceOverlay() {
           </div>
 
           <p className="screen-copy mt-2 text-[0.68rem] uppercase tracking-[0.2em] text-[#5a6d64]">
-            Voice Placeholder
+            语音占位
           </p>
           <p className="mt-2 text-sm leading-6 text-[#24342c]">
-            Listening... release the center button to generate a result.
+            正在聆听…松开中键后开始生成结果。
           </p>
         </motion.div>
       ) : null}

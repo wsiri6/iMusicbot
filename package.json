@@ -5,10 +5,16 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start",
-    "lint": "eslint"
+    "start": "serve out -l 3000",
+    "lint": "eslint",
+    "desktop:web:dev": "NEXT_PUBLIC_DESKTOP_SHELL=tauri next dev --hostname 0.0.0.0",
+    "desktop:web:build": "NEXT_PUBLIC_DESKTOP_SHELL=tauri next build",
+    "desktop:dev": "PATH=\"/Users/lgq/.cargo/bin:$PATH\" tauri dev",
+    "desktop:build": "PATH=\"/Users/lgq/.cargo/bin:$PATH\" tauri build",
+    "tauri": "PATH=\"/Users/lgq/.cargo/bin:$PATH\" tauri"
   },
   "dependencies": {
+    "@tauri-apps/api": "^2.10.1",
     "framer-motion": "^12.38.0",
     "lucide-react": "^1.8.0",
     "next": "16.2.4",
@@ -18,11 +24,13 @@
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
+    "@tauri-apps/cli": "^2.10.1",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.2.4",
+    "serve": "^14.2.6",
     "tailwindcss": "^4",
     "typescript": "^5"
   }
